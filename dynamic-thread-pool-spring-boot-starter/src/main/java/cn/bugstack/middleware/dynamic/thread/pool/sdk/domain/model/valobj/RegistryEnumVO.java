@@ -1,7 +1,7 @@
 package cn.bugstack.middleware.dynamic.thread.pool.sdk.domain.model.valobj;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author jinjie 
  * @description 注册中心枚举值对象 key
  * @create 2024-05-12 16:26
  */
